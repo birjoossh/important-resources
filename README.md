@@ -12,17 +12,17 @@ A personal, curated, and categorized list of useful resources — GitHub repos, 
 
 ## AI
 
-| Resource | Link | Notes |
+| Resource | Link | Description |
 | --- | --- | --- |
-| axi | https://github.com/kunchenguid/axi | GitHub project |
+| axi (Agent eXperience Interface) | https://github.com/kunchenguid/axi | Design principles for agent ergonomics — higher accuracy at lower token cost than both MCP and a regular CLI. Includes reference implementations like `gh-axi`, `chrome-devtools-axi`, and `lavish-axi`. |
 
 ## YouTube
 
 ### AI
 
-| Resource | Link | Notes |
+| Resource | Link | Description |
 | --- | --- | --- |
-| YouTube video | https://www.youtube.com/watch?v=iQyg-KypKAA | YouTube video |
+| L8 Principal's Agentic Engineering Workflow | https://www.youtube.com/watch?v=iQyg-KypKAA | Walkthrough of an agentic engineering workflow from an ex-L8 principal engineer (Meta/Microsoft/Atlassian), covering how to work effectively with coding agents. |
 
 ---
 
