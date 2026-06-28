@@ -5,6 +5,8 @@ A personal, curated, and categorized list of useful resources — GitHub repos, 
 ## Table of Contents
 
 - [AI](#ai)
+- [YouTube](#youtube)
+  - [AI](#ai-1)
 
 ---
 
@@ -13,6 +15,14 @@ A personal, curated, and categorized list of useful resources — GitHub repos, 
 | Resource | Link | Notes |
 | --- | --- | --- |
 | axi | https://github.com/kunchenguid/axi | GitHub project |
+
+## YouTube
+
+### AI
+
+| Resource | Link | Notes |
+| --- | --- | --- |
+| YouTube video | https://www.youtube.com/watch?v=iQyg-KypKAA | YouTube video |
 
 ---
 
